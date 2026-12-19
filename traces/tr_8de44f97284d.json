@@ -1,0 +1,151 @@
+{
+  "trace_id": "tr_8de44f97284d",
+  "question": "What was Q3 revenue?",
+  "user_role": "intern",
+  "access_filter": {
+    "allowed_roles_contains": "intern",
+    "default_deny": true
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "engineering_backup:1",
+      "heading_path": "Overview",
+      "text": "Backup Standard",
+      "doc_id": "engineering_backup",
+      "title": "Backup Standard",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/backup.pdf",
+      "keyword_score": 0.0,
+      "semantic_score": 0.13676,
+      "rrf_score": 0.032002
+    },
+    {
+      "chunk_id": "hr_expense:1",
+      "heading_path": "Overview",
+      "text": "Expense Submission",
+      "doc_id": "hr_expense",
+      "title": "Expense Submission",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "hr/expense.pdf",
+      "keyword_score": 0.0,
+      "semantic_score": 0.24746,
+      "rrf_score": 0.0304779
+    },
+    {
+      "chunk_id": "engineering_observability:1",
+      "heading_path": "Monitoring Standard > Metrics",
+      "text": "Application metrics are retained for 90 days.",
+      "doc_id": "engineering_observability",
+      "title": "Monitoring Standard",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/observability.md",
+      "keyword_score": 0.0,
+      "semantic_score": 0.11697,
+      "rrf_score": 0.0300769
+    },
+    {
+      "chunk_id": "engineering_backup:2",
+      "heading_path": "Retention",
+      "text": "Database backups are retained for 35 days.",
+      "doc_id": "engineering_backup",
+      "title": "Backup Standard",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/backup.pdf",
+      "keyword_score": 0.0,
+      "semantic_score": 0.05863,
+      "rrf_score": 0.0299575
+    },
+    {
+      "chunk_id": "engineering_code_review:1",
+      "heading_path": "Overview",
+      "text": "Code Review Policy\nApproval\nEvery production pull request requires two approvals.",
+      "doc_id": "engineering_code_review",
+      "title": "Code Review Policy",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/code_review.docx",
+      "keyword_score": 0.0,
+      "semantic_score": 0.06472,
+      "rrf_score": 0.0299107
+    }
+  ],
+  "prompt": {
+    "instruction": "You are a company document question-answering assistant. Answer only using the supplied document snippets. Every factual sentence must include a citation such as [1]. Use only the citation numbers provided with the snippets. If the snippets do not support the answer, respond exactly: I don't have enough information to answer that. Never mention inaccessible or restricted documents.",
+    "question": "What was Q3 revenue?",
+    "snippets": [
+      {
+        "ref": 1,
+        "doc_id": "engineering_backup",
+        "chunk_id": "engineering_backup:1",
+        "text": "Backup Standard"
+      },
+      {
+        "ref": 2,
+        "doc_id": "hr_expense",
+        "chunk_id": "hr_expense:1",
+        "text": "Expense Submission"
+      },
+      {
+        "ref": 3,
+        "doc_id": "engineering_observability",
+        "chunk_id": "engineering_observability:1",
+        "text": "Application metrics are retained for 90 days."
+      },
+      {
+        "ref": 4,
+        "doc_id": "engineering_backup",
+        "chunk_id": "engineering_backup:2",
+        "text": "Database backups are retained for 35 days."
+      },
+      {
+        "ref": 5,
+        "doc_id": "engineering_code_review",
+        "chunk_id": "engineering_code_review:1",
+        "text": "Code Review Policy\nApproval\nEvery production pull request requires two approvals."
+      }
+    ]
+  },
+  "result": {
+    "question": "What was Q3 revenue?",
+    "user_role": "intern",
+    "answer": "I don't have enough information to answer that.",
+    "citations": [],
+    "grounded": false,
+    "trace_id": "tr_8de44f97284d"
+  },
+  "latency_ms": {
+    "setup": 0.05,
+    "retrieval": 50598.24,
+    "generation": 5394.74,
+    "total": 55993.03
+  }
+}

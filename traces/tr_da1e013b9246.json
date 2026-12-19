@@ -1,0 +1,159 @@
+{
+  "trace_id": "tr_da1e013b9246",
+  "question": "What is the daily meal reimbursement limit when travelling?",
+  "user_role": "employee",
+  "access_filter": {
+    "allowed_roles_contains": "employee",
+    "default_deny": true
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_travel_policy:1",
+      "heading_path": "Travel and Expense Policy > Meals",
+      "text": "The daily meal reimbursement limit when travelling is $75 per day.",
+      "doc_id": "hr_travel_policy",
+      "title": "Travel and Expense Policy",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "hr/travel_policy.md",
+      "keyword_score": 15.38462,
+      "semantic_score": 0.88997,
+      "rrf_score": 0.0327869
+    },
+    {
+      "chunk_id": "hr_wellness:1",
+      "heading_path": "Overview",
+      "text": "Wellness Benefits\nAllowance\nThe annual wellness allowance is $300 per employee.",
+      "doc_id": "hr_wellness",
+      "title": "Wellness Benefits",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "hr/wellness.docx",
+      "keyword_score": 2.87975,
+      "semantic_score": 0.44882,
+      "rrf_score": 0.031754
+    },
+    {
+      "chunk_id": "hr_training:1",
+      "heading_path": "Learning Budget > Budget",
+      "text": "The annual learning budget is $1200 per employee.",
+      "doc_id": "hr_training",
+      "title": "Learning Budget",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "hr/training.txt",
+      "keyword_score": 2.99135,
+      "semantic_score": 0.27876,
+      "rrf_score": 0.031746
+    },
+    {
+      "chunk_id": "engineering_api:1",
+      "heading_path": "API Guidelines > Timeout",
+      "text": "The default synchronous API timeout is 10 seconds.",
+      "doc_id": "engineering_api",
+      "title": "API Guidelines",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/api.txt",
+      "keyword_score": 2.99135,
+      "semantic_score": 0.12945,
+      "rrf_score": 0.0302135
+    },
+    {
+      "chunk_id": "engineering_backup:1",
+      "heading_path": "Overview",
+      "text": "Backup Standard",
+      "doc_id": "engineering_backup",
+      "title": "Backup Standard",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/backup.pdf",
+      "keyword_score": 0.0,
+      "semantic_score": 0.07796,
+      "rrf_score": 0.0290832
+    }
+  ],
+  "prompt": {
+    "instruction": "You are a company document question-answering assistant. Answer only using the supplied document snippets. Every factual sentence must include a citation such as [1]. Use only the citation numbers provided with the snippets. If the snippets do not support the answer, respond exactly: I don't have enough information to answer that. Never mention inaccessible or restricted documents.",
+    "question": "What is the daily meal reimbursement limit when travelling?",
+    "snippets": [
+      {
+        "ref": 1,
+        "doc_id": "hr_travel_policy",
+        "chunk_id": "hr_travel_policy:1",
+        "text": "The daily meal reimbursement limit when travelling is $75 per day."
+      },
+      {
+        "ref": 2,
+        "doc_id": "hr_wellness",
+        "chunk_id": "hr_wellness:1",
+        "text": "Wellness Benefits\nAllowance\nThe annual wellness allowance is $300 per employee."
+      },
+      {
+        "ref": 3,
+        "doc_id": "hr_training",
+        "chunk_id": "hr_training:1",
+        "text": "The annual learning budget is $1200 per employee."
+      },
+      {
+        "ref": 4,
+        "doc_id": "engineering_api",
+        "chunk_id": "engineering_api:1",
+        "text": "The default synchronous API timeout is 10 seconds."
+      },
+      {
+        "ref": 5,
+        "doc_id": "engineering_backup",
+        "chunk_id": "engineering_backup:1",
+        "text": "Backup Standard"
+      }
+    ]
+  },
+  "result": {
+    "question": "What is the daily meal reimbursement limit when travelling?",
+    "user_role": "employee",
+    "answer": "The daily meal reimbursement limit when travelling is $75 per day. [1]",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "hr_travel_policy",
+        "title": "Travel and Expense Policy",
+        "chunk_id": "hr_travel_policy:1",
+        "excerpt": "The daily meal reimbursement limit when travelling is $75 per day."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_da1e013b9246"
+  },
+  "latency_ms": {
+    "setup": 0.08,
+    "retrieval": 106743.37,
+    "generation": 0.54,
+    "total": 106743.99
+  }
+}

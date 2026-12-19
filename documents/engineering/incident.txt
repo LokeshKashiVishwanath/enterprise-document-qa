@@ -1,0 +1,3 @@
+# Incident Response
+## Escalation
+Severity one incidents must be escalated within 15 minutes.

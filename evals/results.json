@@ -1,0 +1,11 @@
+{
+  "recall_at_5": 1,
+  "mrr": 1.0,
+  "answer_correctness": 1,
+  "citation_accuracy": 1,
+  "faithfulness": 1,
+  "permission_leak_rate": 0,
+  "p50_latency_ms": 11.889714000005824,
+  "p95_latency_ms": 51.801164999972116,
+  "n": 30
+}

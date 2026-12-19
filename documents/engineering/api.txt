@@ -1,0 +1,3 @@
+# API Guidelines
+## Timeout
+The default synchronous API timeout is 10 seconds.

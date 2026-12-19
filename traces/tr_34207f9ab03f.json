@@ -1,0 +1,151 @@
+{
+  "trace_id": "tr_34207f9ab03f",
+  "question": "What was Q3 revenue?",
+  "user_role": "intern",
+  "access_filter": {
+    "allowed_roles_contains": "intern",
+    "default_deny": true
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "engineering_api:1",
+      "heading_path": "API Guidelines > Timeout",
+      "text": "The default synchronous API timeout is 10 seconds.",
+      "doc_id": "engineering_api",
+      "title": "API Guidelines",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/api.txt",
+      "keyword_score": 0.0,
+      "semantic_score": 0.0,
+      "rrf_score": 0.0327869
+    },
+    {
+      "chunk_id": "engineering_backup:1",
+      "heading_path": "Overview",
+      "text": "Backup Standard",
+      "doc_id": "engineering_backup",
+      "title": "Backup Standard",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/backup.pdf",
+      "keyword_score": 0.0,
+      "semantic_score": 0.0,
+      "rrf_score": 0.0322581
+    },
+    {
+      "chunk_id": "engineering_backup:2",
+      "heading_path": "Retention",
+      "text": "Database backups are retained for 35 days.",
+      "doc_id": "engineering_backup",
+      "title": "Backup Standard",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/backup.pdf",
+      "keyword_score": 0.0,
+      "semantic_score": 0.0,
+      "rrf_score": 0.031746
+    },
+    {
+      "chunk_id": "engineering_code_review:1",
+      "heading_path": "Overview",
+      "text": "Code Review Policy\nApproval\nEvery production pull request requires two approvals.",
+      "doc_id": "engineering_code_review",
+      "title": "Code Review Policy",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/code_review.docx",
+      "keyword_score": 0.0,
+      "semantic_score": 0.0,
+      "rrf_score": 0.03125
+    },
+    {
+      "chunk_id": "engineering_deploy:1",
+      "heading_path": "Deployment Policy > Release Window",
+      "text": "Production deployments occur on Tuesdays at 14:00 UTC.",
+      "doc_id": "engineering_deploy",
+      "title": "Deployment Policy",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/deploy.md",
+      "keyword_score": 0.0,
+      "semantic_score": 0.0,
+      "rrf_score": 0.0307692
+    }
+  ],
+  "prompt": {
+    "instruction": "Answer only from the supplied snippets. Cite every factual sentence as [n]. If insufficient, output exactly the refusal. Never mention inaccessible documents.",
+    "question": "What was Q3 revenue?",
+    "snippets": [
+      {
+        "ref": 1,
+        "doc_id": "engineering_api",
+        "chunk_id": "engineering_api:1",
+        "text": "The default synchronous API timeout is 10 seconds."
+      },
+      {
+        "ref": 2,
+        "doc_id": "engineering_backup",
+        "chunk_id": "engineering_backup:1",
+        "text": "Backup Standard"
+      },
+      {
+        "ref": 3,
+        "doc_id": "engineering_backup",
+        "chunk_id": "engineering_backup:2",
+        "text": "Database backups are retained for 35 days."
+      },
+      {
+        "ref": 4,
+        "doc_id": "engineering_code_review",
+        "chunk_id": "engineering_code_review:1",
+        "text": "Code Review Policy\nApproval\nEvery production pull request requires two approvals."
+      },
+      {
+        "ref": 5,
+        "doc_id": "engineering_deploy",
+        "chunk_id": "engineering_deploy:1",
+        "text": "Production deployments occur on Tuesdays at 14:00 UTC."
+      }
+    ]
+  },
+  "result": {
+    "question": "What was Q3 revenue?",
+    "user_role": "intern",
+    "answer": "I don't have enough information to answer that.",
+    "citations": [],
+    "grounded": false,
+    "trace_id": "tr_34207f9ab03f"
+  },
+  "latency_ms": {
+    "setup": 0.06,
+    "retrieval": 8.74,
+    "generation": 0.4,
+    "total": 9.2
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "trace_id": "tr_61b47e125dde",
+  "question": "What does the Travel and Expense Policy say about meals?",
+  "user_role": "employee",
+  "access_filter": {
+    "allowed_roles_contains": "employee",
+    "default_deny": true
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "hr_travel_policy:1",
+      "heading_path": "Travel and Expense Policy > Meals",
+      "text": "The daily meal reimbursement limit when travelling is $75 per day.",
+      "doc_id": "hr_travel_policy",
+      "title": "Travel and Expense Policy",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "hr/travel_policy.md",
+      "keyword_score": 10.23933,
+      "semantic_score": 0.47434,
+      "rrf_score": 0.0327869
+    },
+    {
+      "chunk_id": "hr_expense:1",
+      "heading_path": "Overview",
+      "text": "Expense Submission",
+      "doc_id": "hr_expense",
+      "title": "Expense Submission",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "hr/expense.pdf",
+      "keyword_score": 2.52132,
+      "semantic_score": 0.18257,
+      "rrf_score": 0.0322581
+    },
+    {
+      "chunk_id": "hr_remote_work:1",
+      "heading_path": "Overview",
+      "text": "Remote Work Policy",
+      "doc_id": "hr_remote_work",
+      "title": "Remote Work Policy",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "hr/remote_work.pdf",
+      "keyword_score": 1.78505,
+      "semantic_score": 0.15811,
+      "rrf_score": 0.031746
+    },
+    {
+      "chunk_id": "hr_expense:2",
+      "heading_path": "Deadline",
+      "text": "Expense claims must be submitted within 30 days of purchase.",
+      "doc_id": "hr_expense",
+      "title": "Expense Submission",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "hr/expense.pdf",
+      "keyword_score": 1.73968,
+      "semantic_score": 0.09535,
+      "rrf_score": 0.03125
+    },
+    {
+      "chunk_id": "engineering_api:1",
+      "heading_path": "API Guidelines > Timeout",
+      "text": "The default synchronous API timeout is 10 seconds.",
+      "doc_id": "engineering_api",
+      "title": "API Guidelines",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ],
+      "source_path": "engineering/api.txt",
+      "keyword_score": 1.49567,
+      "semantic_score": 0.08165,
+      "rrf_score": 0.03031
+    }
+  ],
+  "prompt": {
+    "instruction": "Answer only from the supplied snippets. Cite every factual sentence as [n]. If insufficient, output exactly the refusal. Never mention inaccessible documents.",
+    "question": "What does the Travel and Expense Policy say about meals?",
+    "snippets": [
+      {
+        "ref": 1,
+        "doc_id": "hr_travel_policy",
+        "chunk_id": "hr_travel_policy:1",
+        "text": "The daily meal reimbursement limit when travelling is $75 per day."
+      },
+      {
+        "ref": 2,
+        "doc_id": "hr_expense",
+        "chunk_id": "hr_expense:1",
+        "text": "Expense Submission"
+      },
+      {
+        "ref": 3,
+        "doc_id": "hr_remote_work",
+        "chunk_id": "hr_remote_work:1",
+        "text": "Remote Work Policy"
+      },
+      {
+        "ref": 4,
+        "doc_id": "hr_expense",
+        "chunk_id": "hr_expense:2",
+        "text": "Expense claims must be submitted within 30 days of purchase."
+      },
+      {
+        "ref": 5,
+        "doc_id": "engineering_api",
+        "chunk_id": "engineering_api:1",
+        "text": "The default synchronous API timeout is 10 seconds."
+      }
+    ]
+  },
+  "result": {
+    "question": "What does the Travel and Expense Policy say about meals?",
+    "user_role": "employee",
+    "answer": "The daily meal reimbursement limit when travelling is $75 per day. [1]",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "hr_travel_policy",
+        "title": "Travel and Expense Policy",
+        "chunk_id": "hr_travel_policy:1",
+        "excerpt": "The daily meal reimbursement limit when travelling is $75 per day."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_61b47e125dde"
+  },
+  "latency_ms": {
+    "setup": 0.05,
+    "retrieval": 147.89,
+    "generation": 0.43,
+    "total": 148.37
+  }
+}

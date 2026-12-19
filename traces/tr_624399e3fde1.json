@@ -1,0 +1,149 @@
+{
+  "trace_id": "tr_624399e3fde1",
+  "question": "What was Q3 revenue?",
+  "user_role": "finance",
+  "access_filter": {
+    "allowed_roles_contains": "finance",
+    "default_deny": true
+  },
+  "retrieved_chunks": [
+    {
+      "chunk_id": "finance_q3_revenue:1",
+      "heading_path": "Q3 Revenue Report > Revenue",
+      "text": "Q3 revenue was $48.2 million.",
+      "doc_id": "finance_q3_revenue",
+      "title": "Q3 Revenue Report",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ],
+      "source_path": "finance/q3_revenue.md",
+      "keyword_score": 5.64723,
+      "semantic_score": 0.77389,
+      "rrf_score": 0.0327869
+    },
+    {
+      "chunk_id": "finance_margin:2",
+      "heading_path": "Gross Margin",
+      "text": "Gross margin for Q3 was 41 percent.",
+      "doc_id": "finance_margin",
+      "title": "Margin Review",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ],
+      "source_path": "finance/margin.pdf",
+      "keyword_score": 2.94965,
+      "semantic_score": 0.53513,
+      "rrf_score": 0.0322581
+    },
+    {
+      "chunk_id": "finance_audit:1",
+      "heading_path": "Overview",
+      "text": "Audit Fees",
+      "doc_id": "finance_audit",
+      "title": "Audit Fees",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ],
+      "source_path": "finance/audit.pdf",
+      "keyword_score": 0.0,
+      "semantic_score": 0.28422,
+      "rrf_score": 0.031498
+    },
+    {
+      "chunk_id": "finance_forecast:1",
+      "heading_path": "Annual Forecast > Forecast",
+      "text": "The confidential annual revenue forecast is $210 million.",
+      "doc_id": "finance_forecast",
+      "title": "Annual Forecast",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ],
+      "source_path": "finance/forecast.txt",
+      "keyword_score": 1.35118,
+      "semantic_score": 0.24662,
+      "rrf_score": 0.0310245
+    },
+    {
+      "chunk_id": "finance_cash:1",
+      "heading_path": "Cash Position > Liquidity",
+      "text": "The confidential cash reserve is $36 million.",
+      "doc_id": "finance_cash",
+      "title": "Cash Position",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ],
+      "source_path": "finance/cash.txt",
+      "keyword_score": 0.0,
+      "semantic_score": 0.2585,
+      "rrf_score": 0.0305361
+    }
+  ],
+  "prompt": {
+    "instruction": "You are a company document question-answering assistant. Answer only using the supplied document snippets. Every factual sentence must include a citation such as [1]. Use only the citation numbers provided with the snippets. If the snippets do not support the answer, respond exactly: I don't have enough information to answer that. Never mention inaccessible or restricted documents.",
+    "question": "What was Q3 revenue?",
+    "snippets": [
+      {
+        "ref": 1,
+        "doc_id": "finance_q3_revenue",
+        "chunk_id": "finance_q3_revenue:1",
+        "text": "Q3 revenue was $48.2 million."
+      },
+      {
+        "ref": 2,
+        "doc_id": "finance_margin",
+        "chunk_id": "finance_margin:2",
+        "text": "Gross margin for Q3 was 41 percent."
+      },
+      {
+        "ref": 3,
+        "doc_id": "finance_audit",
+        "chunk_id": "finance_audit:1",
+        "text": "Audit Fees"
+      },
+      {
+        "ref": 4,
+        "doc_id": "finance_forecast",
+        "chunk_id": "finance_forecast:1",
+        "text": "The confidential annual revenue forecast is $210 million."
+      },
+      {
+        "ref": 5,
+        "doc_id": "finance_cash",
+        "chunk_id": "finance_cash:1",
+        "text": "The confidential cash reserve is $36 million."
+      }
+    ]
+  },
+  "result": {
+    "question": "What was Q3 revenue?",
+    "user_role": "finance",
+    "answer": "Q3 revenue was $48.2 million [1].",
+    "citations": [
+      {
+        "ref": 1,
+        "doc_id": "finance_q3_revenue",
+        "title": "Q3 Revenue Report",
+        "chunk_id": "finance_q3_revenue:1",
+        "excerpt": "Q3 revenue was $48.2 million."
+      }
+    ],
+    "grounded": true,
+    "trace_id": "tr_624399e3fde1"
+  },
+  "latency_ms": {
+    "setup": 0.05,
+    "retrieval": 135223.06,
+    "generation": 6077.05,
+    "total": 141300.16
+  }
+}

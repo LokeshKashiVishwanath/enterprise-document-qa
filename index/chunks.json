@@ -1,0 +1,559 @@
+[
+  {
+    "chunk_id": "hr_travel_policy:1",
+    "heading_path": "Travel and Expense Policy > Meals",
+    "text": "The daily meal reimbursement limit when travelling is $75 per day.",
+    "doc_id": "hr_travel_policy",
+    "title": "Travel and Expense Policy",
+    "department": "hr",
+    "allowed_roles": [
+      "hr",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "hr/travel_policy.md"
+  },
+  {
+    "chunk_id": "hr_leave_policy:1",
+    "heading_path": "Annual Leave Policy > Leave",
+    "text": "Employees receive 22 paid annual leave days per calendar year.",
+    "doc_id": "hr_leave_policy",
+    "title": "Annual Leave Policy",
+    "department": "hr",
+    "allowed_roles": [
+      "hr",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "hr/leave_policy.txt"
+  },
+  {
+    "chunk_id": "hr_remote_work:1",
+    "heading_path": "Overview",
+    "text": "Remote Work Policy",
+    "doc_id": "hr_remote_work",
+    "title": "Remote Work Policy",
+    "department": "hr",
+    "allowed_roles": [
+      "hr",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "hr/remote_work.pdf"
+  },
+  {
+    "chunk_id": "hr_remote_work:2",
+    "heading_path": "Eligibility",
+    "text": "Employees may work remotely up to three days per week with manager approval.",
+    "doc_id": "hr_remote_work",
+    "title": "Remote Work Policy",
+    "department": "hr",
+    "allowed_roles": [
+      "hr",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "hr/remote_work.pdf"
+  },
+  {
+    "chunk_id": "hr_wellness:1",
+    "heading_path": "Overview",
+    "text": "Wellness Benefits\nAllowance\nThe annual wellness allowance is $300 per employee.",
+    "doc_id": "hr_wellness",
+    "title": "Wellness Benefits",
+    "department": "hr",
+    "allowed_roles": [
+      "hr",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "hr/wellness.docx"
+  },
+  {
+    "chunk_id": "hr_onboarding:1",
+    "heading_path": "New Hire Onboarding > Orientation",
+    "text": "New hires attend orientation on their first Monday.",
+    "doc_id": "hr_onboarding",
+    "title": "New Hire Onboarding",
+    "department": "hr",
+    "allowed_roles": [
+      "hr",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "hr/onboarding.md"
+  },
+  {
+    "chunk_id": "hr_training:1",
+    "heading_path": "Learning Budget > Budget",
+    "text": "The annual learning budget is $1200 per employee.",
+    "doc_id": "hr_training",
+    "title": "Learning Budget",
+    "department": "hr",
+    "allowed_roles": [
+      "hr",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "hr/training.txt"
+  },
+  {
+    "chunk_id": "hr_expense:1",
+    "heading_path": "Overview",
+    "text": "Expense Submission",
+    "doc_id": "hr_expense",
+    "title": "Expense Submission",
+    "department": "hr",
+    "allowed_roles": [
+      "hr",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "hr/expense.pdf"
+  },
+  {
+    "chunk_id": "hr_expense:2",
+    "heading_path": "Deadline",
+    "text": "Expense claims must be submitted within 30 days of purchase.",
+    "doc_id": "hr_expense",
+    "title": "Expense Submission",
+    "department": "hr",
+    "allowed_roles": [
+      "hr",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "hr/expense.pdf"
+  },
+  {
+    "chunk_id": "hr_holiday:1",
+    "heading_path": "Overview",
+    "text": "Holiday Calendar\nFloating Holidays\nEmployees may choose two floating holidays each year.",
+    "doc_id": "hr_holiday",
+    "title": "Holiday Calendar",
+    "department": "hr",
+    "allowed_roles": [
+      "hr",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "hr/holiday.docx"
+  },
+  {
+    "chunk_id": "engineering_deploy:1",
+    "heading_path": "Deployment Policy > Release Window",
+    "text": "Production deployments occur on Tuesdays at 14:00 UTC.",
+    "doc_id": "engineering_deploy",
+    "title": "Deployment Policy",
+    "department": "engineering",
+    "allowed_roles": [
+      "engineering",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "engineering/deploy.md"
+  },
+  {
+    "chunk_id": "engineering_incident:1",
+    "heading_path": "Incident Response > Escalation",
+    "text": "Severity one incidents must be escalated within 15 minutes.",
+    "doc_id": "engineering_incident",
+    "title": "Incident Response",
+    "department": "engineering",
+    "allowed_roles": [
+      "engineering",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "engineering/incident.txt"
+  },
+  {
+    "chunk_id": "engineering_backup:1",
+    "heading_path": "Overview",
+    "text": "Backup Standard",
+    "doc_id": "engineering_backup",
+    "title": "Backup Standard",
+    "department": "engineering",
+    "allowed_roles": [
+      "engineering",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "engineering/backup.pdf"
+  },
+  {
+    "chunk_id": "engineering_backup:2",
+    "heading_path": "Retention",
+    "text": "Database backups are retained for 35 days.",
+    "doc_id": "engineering_backup",
+    "title": "Backup Standard",
+    "department": "engineering",
+    "allowed_roles": [
+      "engineering",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "engineering/backup.pdf"
+  },
+  {
+    "chunk_id": "engineering_code_review:1",
+    "heading_path": "Overview",
+    "text": "Code Review Policy\nApproval\nEvery production pull request requires two approvals.",
+    "doc_id": "engineering_code_review",
+    "title": "Code Review Policy",
+    "department": "engineering",
+    "allowed_roles": [
+      "engineering",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "engineering/code_review.docx"
+  },
+  {
+    "chunk_id": "engineering_observability:1",
+    "heading_path": "Monitoring Standard > Metrics",
+    "text": "Application metrics are retained for 90 days.",
+    "doc_id": "engineering_observability",
+    "title": "Monitoring Standard",
+    "department": "engineering",
+    "allowed_roles": [
+      "engineering",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "engineering/observability.md"
+  },
+  {
+    "chunk_id": "engineering_api:1",
+    "heading_path": "API Guidelines > Timeout",
+    "text": "The default synchronous API timeout is 10 seconds.",
+    "doc_id": "engineering_api",
+    "title": "API Guidelines",
+    "department": "engineering",
+    "allowed_roles": [
+      "engineering",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "engineering/api.txt"
+  },
+  {
+    "chunk_id": "engineering_security:1",
+    "heading_path": "Overview",
+    "text": "Secrets Handling",
+    "doc_id": "engineering_security",
+    "title": "Secrets Handling",
+    "department": "engineering",
+    "allowed_roles": [
+      "engineering",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "engineering/security.pdf"
+  },
+  {
+    "chunk_id": "engineering_security:2",
+    "heading_path": "Rotation",
+    "text": "Production service secrets rotate every 60 days.",
+    "doc_id": "engineering_security",
+    "title": "Secrets Handling",
+    "department": "engineering",
+    "allowed_roles": [
+      "engineering",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "engineering/security.pdf"
+  },
+  {
+    "chunk_id": "engineering_testing:1",
+    "heading_path": "Overview",
+    "text": "Test Coverage Standard\nMinimum\nCritical services require at least 85 percent unit test coverage.",
+    "doc_id": "engineering_testing",
+    "title": "Test Coverage Standard",
+    "department": "engineering",
+    "allowed_roles": [
+      "engineering",
+      "executive",
+      "employee",
+      "intern"
+    ],
+    "source_path": "engineering/testing.docx"
+  },
+  {
+    "chunk_id": "finance_q3_revenue:1",
+    "heading_path": "Q3 Revenue Report > Revenue",
+    "text": "Q3 revenue was $48.2 million.",
+    "doc_id": "finance_q3_revenue",
+    "title": "Q3 Revenue Report",
+    "department": "finance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "source_path": "finance/q3_revenue.md"
+  },
+  {
+    "chunk_id": "finance_forecast:1",
+    "heading_path": "Annual Forecast > Forecast",
+    "text": "The confidential annual revenue forecast is $210 million.",
+    "doc_id": "finance_forecast",
+    "title": "Annual Forecast",
+    "department": "finance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "source_path": "finance/forecast.txt"
+  },
+  {
+    "chunk_id": "finance_margin:1",
+    "heading_path": "Overview",
+    "text": "Margin Review",
+    "doc_id": "finance_margin",
+    "title": "Margin Review",
+    "department": "finance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "source_path": "finance/margin.pdf"
+  },
+  {
+    "chunk_id": "finance_margin:2",
+    "heading_path": "Gross Margin",
+    "text": "Gross margin for Q3 was 41 percent.",
+    "doc_id": "finance_margin",
+    "title": "Margin Review",
+    "department": "finance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "source_path": "finance/margin.pdf"
+  },
+  {
+    "chunk_id": "finance_payroll:1",
+    "heading_path": "Overview",
+    "text": "Payroll Budget\nBudget\nThe confidential payroll budget is $24 million.",
+    "doc_id": "finance_payroll",
+    "title": "Payroll Budget",
+    "department": "finance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "source_path": "finance/payroll.docx"
+  },
+  {
+    "chunk_id": "finance_pricing:1",
+    "heading_path": "Pricing Plan > Discount",
+    "text": "Enterprise contracts may receive a 12 percent negotiated discount.",
+    "doc_id": "finance_pricing",
+    "title": "Pricing Plan",
+    "department": "finance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "source_path": "finance/pricing.md"
+  },
+  {
+    "chunk_id": "finance_cash:1",
+    "heading_path": "Cash Position > Liquidity",
+    "text": "The confidential cash reserve is $36 million.",
+    "doc_id": "finance_cash",
+    "title": "Cash Position",
+    "department": "finance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "source_path": "finance/cash.txt"
+  },
+  {
+    "chunk_id": "finance_audit:1",
+    "heading_path": "Overview",
+    "text": "Audit Fees",
+    "doc_id": "finance_audit",
+    "title": "Audit Fees",
+    "department": "finance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "source_path": "finance/audit.pdf"
+  },
+  {
+    "chunk_id": "finance_audit:2",
+    "heading_path": "Fees",
+    "text": "The annual external audit fee is $185000.",
+    "doc_id": "finance_audit",
+    "title": "Audit Fees",
+    "department": "finance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "source_path": "finance/audit.pdf"
+  },
+  {
+    "chunk_id": "finance_tax:1",
+    "heading_path": "Overview",
+    "text": "Tax Reserve\nReserve\nThe internal tax reserve is $4.5 million.",
+    "doc_id": "finance_tax",
+    "title": "Tax Reserve",
+    "department": "finance",
+    "allowed_roles": [
+      "finance",
+      "executive"
+    ],
+    "source_path": "finance/tax.docx"
+  },
+  {
+    "chunk_id": "legal_retention:1",
+    "heading_path": "Records Retention > Contracts",
+    "text": "Signed customer contracts are retained for seven years.",
+    "doc_id": "legal_retention",
+    "title": "Records Retention",
+    "department": "legal",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "source_path": "legal/retention.md"
+  },
+  {
+    "chunk_id": "legal_privacy:1",
+    "heading_path": "Privacy Procedure > Requests",
+    "text": "Privacy access requests are acknowledged within five business days.",
+    "doc_id": "legal_privacy",
+    "title": "Privacy Procedure",
+    "department": "legal",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "source_path": "legal/privacy.txt"
+  },
+  {
+    "chunk_id": "legal_nda:1",
+    "heading_path": "Overview",
+    "text": "NDA Standard",
+    "doc_id": "legal_nda",
+    "title": "NDA Standard",
+    "department": "legal",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "source_path": "legal/nda.pdf"
+  },
+  {
+    "chunk_id": "legal_nda:2",
+    "heading_path": "Duration",
+    "text": "Standard nondisclosure agreements last three years.",
+    "doc_id": "legal_nda",
+    "title": "NDA Standard",
+    "department": "legal",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "source_path": "legal/nda.pdf"
+  },
+  {
+    "chunk_id": "legal_vendor:1",
+    "heading_path": "Overview",
+    "text": "Vendor Review\nReview\nLegal reviews high-risk vendor agreements before signature.",
+    "doc_id": "legal_vendor",
+    "title": "Vendor Review",
+    "department": "legal",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "source_path": "legal/vendor.docx"
+  },
+  {
+    "chunk_id": "legal_litigation:1",
+    "heading_path": "Litigation Hold > Hold",
+    "text": "Records under litigation hold must not be deleted.",
+    "doc_id": "legal_litigation",
+    "title": "Litigation Hold",
+    "department": "legal",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "source_path": "legal/litigation.md"
+  },
+  {
+    "chunk_id": "legal_trademark:1",
+    "heading_path": "Brand Guidelines > Usage",
+    "text": "External trademark use requires written legal approval.",
+    "doc_id": "legal_trademark",
+    "title": "Brand Guidelines",
+    "department": "legal",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "source_path": "legal/trademark.txt"
+  },
+  {
+    "chunk_id": "legal_dpa:1",
+    "heading_path": "Overview",
+    "text": "Data Processing Addendum",
+    "doc_id": "legal_dpa",
+    "title": "Data Processing Addendum",
+    "department": "legal",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "source_path": "legal/dpa.pdf"
+  },
+  {
+    "chunk_id": "legal_dpa:2",
+    "heading_path": "Requirement",
+    "text": "Customer data processors must sign a data processing addendum.",
+    "doc_id": "legal_dpa",
+    "title": "Data Processing Addendum",
+    "department": "legal",
+    "allowed_roles": [
+      "legal",
+      "executive"
+    ],
+    "source_path": "legal/dpa.pdf"
+  },
+  {
+    "chunk_id": "legal_export:1",
+    "heading_path": "Overview",
+    "text": "Export Compliance\nScreening\nCross-border exports require sanctions screening.",
+    "doc_id": "legal_export",
+    "title": "Export Compliance",
+    "department": "legal",
+    "allowed_roles": [],
+    "source_path": "legal/export.docx"
+  }
+]

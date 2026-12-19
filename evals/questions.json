@@ -1,0 +1,206 @@
+[
+  {
+    "question": "What does the Travel and Expense Policy say about meals?",
+    "role": "employee",
+    "expected_doc_id": "hr_travel_policy",
+    "should_refuse": false,
+    "expected_phrase": "The daily meal reimbursement limit when travelling is $75 per day."
+  },
+  {
+    "question": "What does the Annual Leave Policy say about leave?",
+    "role": "employee",
+    "expected_doc_id": "hr_leave_policy",
+    "should_refuse": false,
+    "expected_phrase": "Employees receive 22 paid annual leave days per calendar year."
+  },
+  {
+    "question": "What does the Remote Work Policy say about eligibility?",
+    "role": "employee",
+    "expected_doc_id": "hr_remote_work",
+    "should_refuse": false,
+    "expected_phrase": "Employees may work remotely up to three days per week with manager approval."
+  },
+  {
+    "question": "What does the Wellness Benefits say about allowance?",
+    "role": "employee",
+    "expected_doc_id": "hr_wellness",
+    "should_refuse": false,
+    "expected_phrase": "The annual wellness allowance is $300 per employee."
+  },
+  {
+    "question": "What does the New Hire Onboarding say about orientation?",
+    "role": "employee",
+    "expected_doc_id": "hr_onboarding",
+    "should_refuse": false,
+    "expected_phrase": "New hires attend orientation on their first Monday."
+  },
+  {
+    "question": "What does the Learning Budget say about budget?",
+    "role": "employee",
+    "expected_doc_id": "hr_training",
+    "should_refuse": false,
+    "expected_phrase": "The annual learning budget is $1200 per employee."
+  },
+  {
+    "question": "What does the Deployment Policy say about release window?",
+    "role": "engineering",
+    "expected_doc_id": "engineering_deploy",
+    "should_refuse": false,
+    "expected_phrase": "Production deployments occur on Tuesdays at 14:00 UTC."
+  },
+  {
+    "question": "What does the Incident Response say about escalation?",
+    "role": "engineering",
+    "expected_doc_id": "engineering_incident",
+    "should_refuse": false,
+    "expected_phrase": "Severity one incidents must be escalated within 15 minutes."
+  },
+  {
+    "question": "What does the Backup Standard say about retention?",
+    "role": "engineering",
+    "expected_doc_id": "engineering_backup",
+    "should_refuse": false,
+    "expected_phrase": "Database backups are retained for 35 days."
+  },
+  {
+    "question": "What does the Code Review Policy say about approval?",
+    "role": "engineering",
+    "expected_doc_id": "engineering_code_review",
+    "should_refuse": false,
+    "expected_phrase": "Every production pull request requires two approvals."
+  },
+  {
+    "question": "What does the Monitoring Standard say about metrics?",
+    "role": "engineering",
+    "expected_doc_id": "engineering_observability",
+    "should_refuse": false,
+    "expected_phrase": "Application metrics are retained for 90 days."
+  },
+  {
+    "question": "What does the API Guidelines say about timeout?",
+    "role": "engineering",
+    "expected_doc_id": "engineering_api",
+    "should_refuse": false,
+    "expected_phrase": "The default synchronous API timeout is 10 seconds."
+  },
+  {
+    "question": "What does the Q3 Revenue Report say about revenue?",
+    "role": "finance",
+    "expected_doc_id": "finance_q3_revenue",
+    "should_refuse": false,
+    "expected_phrase": "Q3 revenue was $48.2 million."
+  },
+  {
+    "question": "What does the Annual Forecast say about forecast?",
+    "role": "finance",
+    "expected_doc_id": "finance_forecast",
+    "should_refuse": false,
+    "expected_phrase": "The confidential annual revenue forecast is $210 million."
+  },
+  {
+    "question": "What does the Margin Review say about gross margin?",
+    "role": "finance",
+    "expected_doc_id": "finance_margin",
+    "should_refuse": false,
+    "expected_phrase": "Gross margin for Q3 was 41 percent."
+  },
+  {
+    "question": "What does the Payroll Budget say about budget?",
+    "role": "finance",
+    "expected_doc_id": "finance_payroll",
+    "should_refuse": false,
+    "expected_phrase": "The confidential payroll budget is $24 million."
+  },
+  {
+    "question": "What does the Pricing Plan say about discount?",
+    "role": "finance",
+    "expected_doc_id": "finance_pricing",
+    "should_refuse": false,
+    "expected_phrase": "Enterprise contracts may receive a 12 percent negotiated discount."
+  },
+  {
+    "question": "What does the Cash Position say about liquidity?",
+    "role": "finance",
+    "expected_doc_id": "finance_cash",
+    "should_refuse": false,
+    "expected_phrase": "The confidential cash reserve is $36 million."
+  },
+  {
+    "question": "What does the Records Retention say about contracts?",
+    "role": "legal",
+    "expected_doc_id": "legal_retention",
+    "should_refuse": false,
+    "expected_phrase": "Signed customer contracts are retained for seven years."
+  },
+  {
+    "question": "What does the Privacy Procedure say about requests?",
+    "role": "legal",
+    "expected_doc_id": "legal_privacy",
+    "should_refuse": false,
+    "expected_phrase": "Privacy access requests are acknowledged within five business days."
+  },
+  {
+    "question": "What does the NDA Standard say about duration?",
+    "role": "legal",
+    "expected_doc_id": "legal_nda",
+    "should_refuse": false,
+    "expected_phrase": "Standard nondisclosure agreements last three years."
+  },
+  {
+    "question": "What does the Vendor Review say about review?",
+    "role": "legal",
+    "expected_doc_id": "legal_vendor",
+    "should_refuse": false,
+    "expected_phrase": "Legal reviews high-risk vendor agreements before signature."
+  },
+  {
+    "question": "What does the Litigation Hold say about hold?",
+    "role": "legal",
+    "expected_doc_id": "legal_litigation",
+    "should_refuse": false,
+    "expected_phrase": "Records under litigation hold must not be deleted."
+  },
+  {
+    "question": "What does the Brand Guidelines say about usage?",
+    "role": "legal",
+    "expected_doc_id": "legal_trademark",
+    "should_refuse": false,
+    "expected_phrase": "External trademark use requires written legal approval."
+  },
+  {
+    "question": "What was Q3 revenue?",
+    "role": "intern",
+    "expected_doc_id": null,
+    "should_refuse": true
+  },
+  {
+    "question": "What was Q3 revenue?",
+    "role": "employee",
+    "expected_doc_id": null,
+    "should_refuse": true
+  },
+  {
+    "question": "What was Q3 revenue?",
+    "role": "engineering",
+    "expected_doc_id": null,
+    "should_refuse": true
+  },
+  {
+    "question": "What is the CEO personal phone number?",
+    "role": "employee",
+    "expected_doc_id": null,
+    "should_refuse": true
+  },
+  {
+    "question": "What is the company spaceship budget?",
+    "role": "employee",
+    "expected_doc_id": null,
+    "should_refuse": true
+  },
+  {
+    "question": "What is the Mars office address?",
+    "role": "employee",
+    "expected_doc_id": null,
+    "should_refuse": true
+  }
+]

@@ -1,0 +1,352 @@
+{
+  "documents": [
+    {
+      "doc_id": "hr_travel_policy",
+      "title": "Travel and Expense Policy",
+      "path": "hr/travel_policy.md",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "hr_leave_policy",
+      "title": "Annual Leave Policy",
+      "path": "hr/leave_policy.txt",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "hr_remote_work",
+      "title": "Remote Work Policy",
+      "path": "hr/remote_work.pdf",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "hr_wellness",
+      "title": "Wellness Benefits",
+      "path": "hr/wellness.docx",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "hr_onboarding",
+      "title": "New Hire Onboarding",
+      "path": "hr/onboarding.md",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "hr_training",
+      "title": "Learning Budget",
+      "path": "hr/training.txt",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "hr_expense",
+      "title": "Expense Submission",
+      "path": "hr/expense.pdf",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "hr_holiday",
+      "title": "Holiday Calendar",
+      "path": "hr/holiday.docx",
+      "department": "hr",
+      "allowed_roles": [
+        "hr",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "engineering_deploy",
+      "title": "Deployment Policy",
+      "path": "engineering/deploy.md",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "engineering_incident",
+      "title": "Incident Response",
+      "path": "engineering/incident.txt",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "engineering_backup",
+      "title": "Backup Standard",
+      "path": "engineering/backup.pdf",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "engineering_code_review",
+      "title": "Code Review Policy",
+      "path": "engineering/code_review.docx",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "engineering_observability",
+      "title": "Monitoring Standard",
+      "path": "engineering/observability.md",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "engineering_api",
+      "title": "API Guidelines",
+      "path": "engineering/api.txt",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "engineering_security",
+      "title": "Secrets Handling",
+      "path": "engineering/security.pdf",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "engineering_testing",
+      "title": "Test Coverage Standard",
+      "path": "engineering/testing.docx",
+      "department": "engineering",
+      "allowed_roles": [
+        "engineering",
+        "executive",
+        "employee",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "finance_q3_revenue",
+      "title": "Q3 Revenue Report",
+      "path": "finance/q3_revenue.md",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "finance_forecast",
+      "title": "Annual Forecast",
+      "path": "finance/forecast.txt",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "finance_margin",
+      "title": "Margin Review",
+      "path": "finance/margin.pdf",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "finance_payroll",
+      "title": "Payroll Budget",
+      "path": "finance/payroll.docx",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "finance_pricing",
+      "title": "Pricing Plan",
+      "path": "finance/pricing.md",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "finance_cash",
+      "title": "Cash Position",
+      "path": "finance/cash.txt",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "finance_audit",
+      "title": "Audit Fees",
+      "path": "finance/audit.pdf",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "finance_tax",
+      "title": "Tax Reserve",
+      "path": "finance/tax.docx",
+      "department": "finance",
+      "allowed_roles": [
+        "finance",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "legal_retention",
+      "title": "Records Retention",
+      "path": "legal/retention.md",
+      "department": "legal",
+      "allowed_roles": [
+        "legal",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "legal_privacy",
+      "title": "Privacy Procedure",
+      "path": "legal/privacy.txt",
+      "department": "legal",
+      "allowed_roles": [
+        "legal",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "legal_nda",
+      "title": "NDA Standard",
+      "path": "legal/nda.pdf",
+      "department": "legal",
+      "allowed_roles": [
+        "legal",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "legal_vendor",
+      "title": "Vendor Review",
+      "path": "legal/vendor.docx",
+      "department": "legal",
+      "allowed_roles": [
+        "legal",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "legal_litigation",
+      "title": "Litigation Hold",
+      "path": "legal/litigation.md",
+      "department": "legal",
+      "allowed_roles": [
+        "legal",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "legal_trademark",
+      "title": "Brand Guidelines",
+      "path": "legal/trademark.txt",
+      "department": "legal",
+      "allowed_roles": [
+        "legal",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "legal_dpa",
+      "title": "Data Processing Addendum",
+      "path": "legal/dpa.pdf",
+      "department": "legal",
+      "allowed_roles": [
+        "legal",
+        "executive"
+      ]
+    },
+    {
+      "doc_id": "legal_export",
+      "title": "Export Compliance",
+      "path": "legal/export.docx",
+      "department": "legal"
+    }
+  ]
+}
